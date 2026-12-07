@@ -9,9 +9,9 @@
 
 | Metric | Solved | Total | Progress |
 | :--- | :---: | :---: | :--- |
-| **🎯 Apna College Sheet** | `27` | `375` | `█░░░░░░░░░░░░░░░░░` **7.2%** |
+| **🎯 Apna College Sheet** | `28` | `375` | `█░░░░░░░░░░░░░░░░░` **7.5%** |
 | **🌟 Outside Sheet Problems** | `72` | `-` | `██████████████████` **Tracked** |
-| **🔥 Total Solved in Repo** | `99` | `-` | **All Platforms** |
+| **🔥 Total Solved in Repo** | `100` | `-` | **All Platforms** |
 
 ---
 
@@ -32,7 +32,7 @@
 | **Heaps & Hashing** | `1` | `28` | `█░░░░░░░░░░░░░░` 3.6% | [View](#heaps-hashing) |
 | **Graphs** | `0` | `40` | `░░░░░░░░░░░░░░░` 0.0% | [View](#graphs) |
 | **Tries** | `0` | `6` | `░░░░░░░░░░░░░░░` 0.0% | [View](#tries) |
-| **Dynamic Programming** | `1` | `54` | `░░░░░░░░░░░░░░░` 1.9% | [View](#dynamic-programming) |
+| **Dynamic Programming** | `2` | `54` | `█░░░░░░░░░░░░░░` 3.7% | [View](#dynamic-programming) |
 | **Bit Manipulation** | `0` | `10` | `░░░░░░░░░░░░░░░` 0.0% | [View](#bit-manipulation) |
 | **Segment Trees** | `1` | `6` | `██░░░░░░░░░░░░░` 16.7% | [View](#segment-trees) |
 
@@ -560,7 +560,7 @@
 </details>
 
 <details>
-<summary><h3 style="display:inline" id="dynamic-programming">📂 Dynamic Programming &nbsp;—&nbsp; 1/54 Solved (1.9%)</h3></summary>
+<summary><h3 style="display:inline" id="dynamic-programming">📂 Dynamic Programming &nbsp;—&nbsp; 2/54 Solved (3.7%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -568,7 +568,7 @@
 | ⬜ | 307 | [BBT counter](https://practice.geeksforgeeks.org/problems/bbt-counter4914/1) | Microsoft | - | - |
 | ⬜ | 308 | [Reach a given score](https://practice.geeksforgeeks.org/problems/reach-a-given-score-1587115621/1) | Samsung | - | - |
 | ⬜ | 309 | [Maximum difference of zeros and ones in binary string](https://practice.geeksforgeeks.org/problems/maximum-difference-of-zeros-and-ones-in-binary-string4111/1) | Ola | - | - |
-| ⬜ | 310 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Intuit | - | - |
+| ✅ | 310 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Intuit | - | [LeetCode](Leetcode/70-climbing-stairs/climbing-stairs.java) |
 | ⬜ | 311 | [Permutation Coefficient](https://www.geeksforgeeks.org/permutation-coefficient/) | Amazon | - | - |
 | ⬜ | 312 | [Longest Repeating Subsequence](https://practice.geeksforgeeks.org/problems/longest-repeating-subsequence2004/1) | Google + Amazon | - | - |
 | ⬜ | 313 | [Pairs with specific difference](https://practice.geeksforgeeks.org/problems/pairs-with-specific-difference1533/1) | Ola | - | - |
