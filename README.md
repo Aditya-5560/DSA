@@ -9,9 +9,9 @@
 
 | Metric | Solved | Total | Progress |
 | :--- | :---: | :---: | :--- |
-| **🎯 Apna College Sheet** | `28` | `375` | `█░░░░░░░░░░░░░░░░░` **7.5%** |
+| **🎯 Apna College Sheet** | `29` | `375` | `█░░░░░░░░░░░░░░░░░` **7.7%** |
 | **🌟 Outside Sheet Problems** | `73` | `-` | `██████████████████` **Tracked** |
-| **🔥 Total Solved in Repo** | `101` | `-` | **All Platforms** |
+| **🔥 Total Solved in Repo** | `102` | `-` | **All Platforms** |
 
 ---
 
@@ -22,7 +22,7 @@
 | **Arrays** | `8` | `26` | `█████░░░░░░░░░░` 30.8% | [View](#arrays) |
 | **Strings** | `7` | `22` | `█████░░░░░░░░░░` 31.8% | [View](#strings) |
 | **2D Arrays** | `2` | `10` | `███░░░░░░░░░░░░` 20.0% | [View](#2d-arrays) |
-| **Searching & Sorting** | `0` | `23` | `░░░░░░░░░░░░░░░` 0.0% | [View](#searching-sorting) |
+| **Searching & Sorting** | `1` | `23` | `█░░░░░░░░░░░░░░` 4.3% | [View](#searching-sorting) |
 | **Backtracking** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#backtracking) |
 | **Linked List** | `7` | `26` | `████░░░░░░░░░░░` 26.9% | [View](#linked-list) |
 | **Stacks & Queues** | `0` | `27` | `░░░░░░░░░░░░░░░` 0.0% | [View](#stacks-queues) |
@@ -214,7 +214,7 @@
 </details>
 
 <details>
-<summary><h3 style="display:inline" id="searching-sorting">📂 Searching & Sorting &nbsp;—&nbsp; 0/23 Solved (0.0%)</h3></summary>
+<summary><h3 style="display:inline" id="searching-sorting">📂 Searching & Sorting &nbsp;—&nbsp; 1/23 Solved (4.3%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -224,7 +224,7 @@
 | ⬜ | 62 | [Searching in an array where adjacent differ by at most k](https://www.geeksforgeeks.org/searching-array-adjacent-differ-k/) | TCS Amazon | - | - |
 | ⬜ | 63 | [ceiling in a sorted array](https://www.geeksforgeeks.org/ceiling-in-a-sorted-array/) | TCS | - | - |
 | ⬜ | 64 | [Piar with given difference](https://www.geeksforgeeks.org/find-a-pair-with-the-given-difference/) | Amazon Visa | - | - |
-| ⬜ | 65 | [majority element](https://www.geeksforgeeks.org/majority-element/) | Amazon+ Google | - | - |
+| ✅ | 65 | [majority element](https://www.geeksforgeeks.org/majority-element/) | Amazon+ Google | - | [LeetCode](Leetcode/169-majority-element/majority-element.java) |
 | ⬜ | 66 | [count triplets with sum smaller that a given value](https://www.geeksforgeeks.org/count-triplets-with-sum-smaller-that-a-given-value/) | Amazon SAP Labs | - | - |
 | ⬜ | 67 | [Maximum Sum Subsequence with no adjacent elements](https://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/) | Amazon FactSet Oxigen Wallet OYO Rooms Paytm Walmart Yahoo Adobe Flipkart | - | - |
 | ⬜ | 68 | [Merge Sorted Arrays using O(1) Space](https://www.geeksforgeeks.org/merge-two-sorted-arrays-o1-extra-space/) | Amdocs Brocade Goldman Sachs Juniper Networks Linkedin Microsoft Quikr Snapdeal Synopsys Zoho Adobe | - | - |
