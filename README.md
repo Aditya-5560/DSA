@@ -9,9 +9,9 @@
 
 | Metric | Solved | Total | Progress |
 | :--- | :---: | :---: | :--- |
-| **🎯 Apna College Sheet** | `29` | `375` | `█░░░░░░░░░░░░░░░░░` **7.7%** |
+| **🎯 Apna College Sheet** | `30` | `375` | `█░░░░░░░░░░░░░░░░░` **8.0%** |
 | **🌟 Outside Sheet Problems** | `78` | `-` | `██████████████████` **Tracked** |
-| **🔥 Total Solved in Repo** | `107` | `-` | **All Platforms** |
+| **🔥 Total Solved in Repo** | `108` | `-` | **All Platforms** |
 
 ---
 
@@ -24,7 +24,7 @@
 | **2D Arrays** | `2` | `10` | `███░░░░░░░░░░░░` 20.0% | [View](#2d-arrays) |
 | **Searching & Sorting** | `1` | `23` | `█░░░░░░░░░░░░░░` 4.3% | [View](#searching-sorting) |
 | **Backtracking** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#backtracking) |
-| **Linked List** | `7` | `26` | `████░░░░░░░░░░░` 26.9% | [View](#linked-list) |
+| **Linked List** | `8` | `26` | `█████░░░░░░░░░░` 30.8% | [View](#linked-list) |
 | **Stacks & Queues** | `0` | `27` | `░░░░░░░░░░░░░░░` 0.0% | [View](#stacks-queues) |
 | **Greedy** | `0` | `22` | `░░░░░░░░░░░░░░░` 0.0% | [View](#greedy) |
 | **Binary Trees** | `0` | `33` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-trees) |
@@ -283,7 +283,7 @@
 </details>
 
 <details>
-<summary><h3 style="display:inline" id="linked-list">📂 Linked List &nbsp;—&nbsp; 7/26 Solved (26.9%)</h3></summary>
+<summary><h3 style="display:inline" id="linked-list">📂 Linked List &nbsp;—&nbsp; 8/26 Solved (30.8%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -296,7 +296,7 @@
 | ⬜ | 109 | [Multiply two numbers represented linked lists](https://www.geeksforgeeks.org/multiply-two-numbers-represented-linked-lists/) | Amazon | - | - |
 | ✅ | 110 | [Remove nth node from end of list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Accolite Adobe Amazon Citicorp Epic Systems FactSet Hike MAQ Software Monotype Solutions Morgan Stanley OYO Rooms Qualcomm Samsung Snapdeal Flipkart | - | [LeetCode](Leetcode/19-remove-nth-node-from-end-of-list/remove-nth-node-from-end-of-list.java) |
 | ✅ | 111 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Amazon Microsoft OYO Rooms Intuit | - | [LeetCode](Leetcode/143-reorder-list/reorder-list.java) |
-| ⬜ | 112 | [Detect and remove loop in a linked list](https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/) | Accolite Amazon D-E-Shaw Hike Lybrate Mahindra Comviva MakeMyTrip MAQ Software OYO Rooms Paytm Qualcomm Samsung SAP Labs Snapdeal Veritas VMWare Walmart Adobe | - | - |
+| ✅ | 112 | [Detect and remove loop in a linked list](https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/) | Accolite Amazon D-E-Shaw Hike Lybrate Mahindra Comviva MakeMyTrip MAQ Software OYO Rooms Paytm Qualcomm Samsung SAP Labs Snapdeal Veritas VMWare Walmart Adobe | - | [LeetCode](Leetcode/142-linked-list-cycle-ii/linked-list-cycle-ii.java) |
 | ⬜ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | - |
 | ⬜ | 114 | [Flatten a linked list with next and child pointers](https://www.geeksforgeeks.org/flatten-a-linked-list-with-next-and-child-pointers/) | Google | - | - |
 | ⬜ | 115 | [Linked list in zig-zag fashion](https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/) | Micorsoft | - | - |
