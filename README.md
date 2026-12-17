@@ -10,8 +10,8 @@
 | Metric | Solved | Total | Progress |
 | :--- | :---: | :---: | :--- |
 | **🎯 Apna College Sheet** | `30` | `375` | `█░░░░░░░░░░░░░░░░░` **8.0%** |
-| **🌟 Outside Sheet Problems** | `78` | `-` | `██████████████████` **Tracked** |
-| **🔥 Total Solved in Repo** | `108` | `-` | **All Platforms** |
+| **🌟 Outside Sheet Problems** | `79` | `-` | `██████████████████` **Tracked** |
+| **🔥 Total Solved in Repo** | `109` | `-` | **All Platforms** |
 
 ---
 
@@ -39,9 +39,9 @@
 ---
 
 <details>
-<summary><h2 style="display:inline" id="outside-sheet-problems">🌟 Outside Sheet Problems (78 Extra Solved)</h2></summary>
+<summary><h2 style="display:inline" id="outside-sheet-problems">🌟 Outside Sheet Problems (79 Extra Solved)</h2></summary>
 
-> Additional `78` problems solved on LeetCode / GFG outside the Apna College sheet.
+> Additional `79` problems solved on LeetCode / GFG outside the Apna College sheet.
 
 | # | Problem | Platform | Difficulty | Solution |
 | :---: | :--- | :---: | :---: | :---: |
@@ -123,6 +123,7 @@
 | 76 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/9-palindrome-number/palindrome-number.java) |
 | 77 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/908-middle-of-the-linked-list/middle-of-the-linked-list.java) |
 | 78 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/917-boats-to-save-people/boats-to-save-people.java) |
+| 79 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/92-reverse-linked-list-ii/reverse-linked-list-ii.java) |
 
 </details>
 
